@@ -1,0 +1,19 @@
+[project]
+name = "ctd"
+version = "0.1.0"
+description = "ML threat detection on AWS CloudTrail with LLM-assisted triage"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+ctd = "ctd.cli:main"
+
+[tool.setuptools]
+packages = ["ctd"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+ignore = ["S101", "S311"]   # asserts in tests; random is for simulation, not security
