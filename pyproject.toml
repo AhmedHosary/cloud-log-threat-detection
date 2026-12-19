@@ -17,3 +17,6 @@ line-length = 120
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "S"]
 ignore = ["S101", "S311"]   # asserts in tests; random is for simulation, not security
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
